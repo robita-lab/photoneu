@@ -1,0 +1,9 @@
+pandas
+opencv-contrib-python
+numpy
+statistics
+datetime
+matplotlib
+seaborn
+scipy
+scikit-learn

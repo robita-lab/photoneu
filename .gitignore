@@ -5,3 +5,4 @@ src
 transfer_learning_masterIA
 *.pyc
 *.cpython-39.pyc
+.vscode
